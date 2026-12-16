@@ -1,7 +1,7 @@
 {
-  "version": "1.0.24",
-  "size": 3718172,
-  "sha256": "1e95c92d15832b6681db722116152b806d9cd8a79dc55869bd7659e3987b5e67",
-  "exeSha256": "d9cf5291113c9b4006254bbded625db41c3349f53079eea7f65c5efa407a6fd4",
-  "signature": "UXVhfmlOvyfTepVo/k1kFMywehnZgGU0uVRGrSeyEgoRjLZhfO/NpezdZb5RGOQV1139UBxU+gTMPXkNM3/tDA=="
+  "version": "1.0.25",
+  "size": 3840028,
+  "sha256": "73e05b65b3105cd5b116546ce61c5709ac174076c5ae36588f8a76ce85793feb",
+  "exeSha256": "037dfe92de5d0cea63c4e7d1638862936e954b01b8d8eeccd4e961ac93be122f",
+  "signature": "dPGKZAGPdIWBrpQZpUJk/UJDhr88CugSURu5b6w2+wbkUkjyJ/mkCQR0YkqF+Dkd8piAkQFQjgbwcr3kMTkFAg=="
 }
